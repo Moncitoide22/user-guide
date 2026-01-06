@@ -1,0 +1,8 @@
+site_name: Guía de usuario APP
+nav:
+  - Inicio: index.md
+  - Sobre Nosotros: about.md
+
+theme:
+  name: material
+  language: es
